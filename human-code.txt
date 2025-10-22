@@ -1,0 +1,17 @@
+SE voglio sorprendere Silvia per il compleanno
+    SE la spedizione è prime e arriva entro domani
+	regalo = lampada SE è disponibile e ha un' altezza tra 20 e 50 cm
+        ALTRIMENTI 
+            regalo = stilografica SE è disponibile e il prezzo è <= 150 euro
+    ALTRIMENTI SE la spedizione è in ritardo
+        SE è aperta la libreria in città
+	regalo = libro romantico
+            SE c'è di Nicholas Sparks
+                regalo = libro di Nicholas Sparks
+            ALTRIMENTI di Felicia Kingsley
+                regalo = libro di Felicia Kingsley
+    ALTRIMENTI
+        Buono amazon
+	
+
+	
